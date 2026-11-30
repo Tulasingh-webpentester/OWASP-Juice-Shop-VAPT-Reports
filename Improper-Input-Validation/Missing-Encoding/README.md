@@ -118,6 +118,7 @@ Juice Shop challenge solved notification and scoreboard displaying the Missing E
 
 ## 9. Conclusion
 
+[View Missing Encoding Report](./Missing-Encoding-Report.pdf)
 The Missing Encoding challenge demonstrated how improper handling of reserved URL characters can prevent legitimate resources from being retrieved.
 
 By URL-encoding the `#` characters as `%23`, the intended image was successfully loaded.
